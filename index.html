@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remake — Support</title>
+  <style>
+    :root { --bg:#060912; --card:#0c1530; --text:#eef2ff; --muted:#9fb0d0; --accent:#39b6ff; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6; -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 640px; margin: 0 auto; padding: 64px 24px 80px; }
+    .badge {
+      display: inline-block; font-family: ui-monospace, "SF Mono", Menlo, monospace;
+      font-size: 12px; letter-spacing: 2px; color: var(--accent);
+      border: 1px solid rgba(57,182,255,0.35); border-radius: 999px; padding: 6px 14px;
+    }
+    h1 { font-size: 34px; margin: 20px 0 8px; font-weight: 800; }
+    h2 { font-size: 19px; margin: 36px 0 8px; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .card {
+      background: var(--card); border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 16px; padding: 22px 24px; margin-top: 18px;
+    }
+    .email { font-size: 18px; font-weight: 600; color: var(--text); }
+    footer { margin-top: 48px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">REMAKE</span>
+    <h1>Support</h1>
+    <p>Remake is a daily quest tracker that helps you build a stretch, workout, nutrition, mindfulness, and activity routine — with everything stored privately on your device.</p>
+
+    <div class="card">
+      <h2 style="margin-top:0">Need help?</h2>
+      <p>For questions, bug reports, or feedback, email us and we'll get back to you:</p>
+      <p class="email"><a href="mailto:siddhartha.j.biswas@gmail.com">siddhartha.j.biswas@gmail.com</a></p>
+    </div>
+
+    <h2>Common questions</h2>
+    <p><strong style="color:var(--text)">Where is my data stored?</strong><br />
+    Entirely on your device. Remake has no accounts and no servers — see our
+    <a href="privacy.html">Privacy Policy</a>.</p>
+
+    <p><strong style="color:var(--text)">How do I export or delete my data?</strong><br />
+    Open <em>Settings → Data</em> in the app. You can export everything as CSV or erase it at any time. Deleting the app also removes all of its data permanently.</p>
+
+    <p><strong style="color:var(--text)">Why does the app ask for Apple Health access?</strong><br />
+    Only to read and display your steps, active energy, sleep, weight, resting heart rate, and exercise. This data never leaves your device.</p>
+
+    <footer>
+      © 2026 Remake · <a href="privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
